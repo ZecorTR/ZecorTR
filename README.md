@@ -1,4 +1,6 @@
-## Hi there 👋
+¡Hola! 👋 Soy Emanuel Cardoza 
+Sobre mí
+Soy Ingeniero en Sistemas Computacionales y técnico en programación, con una gran pasión por aprender nuevas tecnologías y mejorar mis habilidades constantemente. Me encanta enfrentar retos y encontrar soluciones creativas mediante la programación.
 
 <!--
 **ZecorTR/ZecorTR** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
