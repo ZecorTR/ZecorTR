@@ -1,4 +1,4 @@
-<h1 align="center">Hola, soy <a href="https://www.linkedin.com/in/emanuel-cardoza-cespedes-a85261354">Emanuel</a>👋</h1>
+<h1 align="center">Hola, soy <a href="https://www.linkedin.com/in/emanuel-cardoza-cespedes-a85261354">Emanuel Cardoza</a>👋</h1>
 
 <p align="center">
   💻 Ingeniero en Sistemas Computacionales y Técnico en Programación 🚀
